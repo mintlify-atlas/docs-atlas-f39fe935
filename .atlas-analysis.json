@@ -1,0 +1,101 @@
+{
+  "projectType": "saas",
+  "projectName": "Toph Bot",
+  "projectDescription": "AI-powered GitHub PR review bot with personalized memory and intelligent code analysis",
+  "theme": "aspen",
+  "primaryColor": "#6366f1",
+  "lightColor": "#818cf8",
+  "darkColor": "#4f46e5",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "installation"
+            ]
+          },
+          {
+            "group": "Core Features",
+            "pages": [
+              "features/pr-reviews",
+              "features/memory-system",
+              "features/preferences",
+              "features/commands"
+            ]
+          },
+          {
+            "group": "Setup & Configuration",
+            "pages": [
+              "setup/github-app",
+              "setup/environment",
+              "setup/deployment"
+            ]
+          },
+          {
+            "group": "User Guide",
+            "pages": [
+              "guide/interacting",
+              "guide/configuring-preferences",
+              "guide/review-styles",
+              "guide/best-practices"
+            ]
+          },
+          {
+            "group": "Advanced",
+            "pages": [
+              "advanced/codebase-indexing",
+              "advanced/memory-blocks",
+              "advanced/architecture"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Webhooks",
+            "pages": [
+              "api/webhook-events",
+              "api/pull-request",
+              "api/comments"
+            ]
+          },
+          {
+            "group": "Commands",
+            "pages": [
+              "api/commands/init",
+              "api/commands/configure",
+              "api/commands/interact"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "AI-powered PR reviews using Cerebras and Letta",
+    "Personalized user preferences with memory blocks",
+    "Command-based interaction system",
+    "Codebase indexing and context awareness",
+    "GitHub App webhook integration",
+    "Per-repository customization"
+  ],
+  "publicApiSurface": [
+    "POST /app-webhook - GitHub App webhook endpoint",
+    "GET /health - Health check endpoint",
+    "GET /status - Status and configuration endpoint",
+    "@toph-bot/init - Initialize user preferences",
+    "@toph-bot/configure - Update preferences",
+    "@toph-bot [query] - Interact with the bot",
+    "handle_pull_request_event",
+    "handle_pr_comment_event",
+    "MemoryManager.find_or_create_preference_block",
+    "MemoryManager.update_preference_block"
+  ]
+}
